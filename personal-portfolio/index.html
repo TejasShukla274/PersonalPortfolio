@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of a Computer Science and Engineering student." />
+  <title>Tejas Shukla | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">TS<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+        <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE & ENGINEERING STUDENT</p>
+        <h1>Building useful things<br>with <span>code & curiosity.</span></h1>
+        <p class="hero-text">Hi, I'm <strong>Tejas Shukla</strong> — a CSE student interested in software development, problem-solving, and creating practical digital products.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="btn secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="quick-facts"><span>📍 India</span><span>🎓 B.Tech CSE</span><span>💻 Java · Web · Python</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="avatar">TS</div>
+          <p class="profile-label">HELLO, WORLD!</p>
+          <h2>Curious mind.<br>Builder's mindset.</h2>
+          <div class="code-line"><span>01</span> const goal = "keep learning";</div>
+          <div class="code-line"><span>02</span> while (curious) build();</div>
+          <div class="card-bottom"><span>AVAILABLE TO LEARN & COLLABORATE</span><span class="live-dot"></span></div>
+        </div>
+        <span class="float-tag tag-top">{"</>"} Developer</span>
+        <span class="float-tag tag-bottom">✦ Problem solver</span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span>who I am.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-intro reveal"><p class="large-copy">I enjoy turning ideas into working products — from planning the experience to writing the code that powers it.</p></div>
+        <div class="about-details reveal"><p>I'm pursuing a Bachelor of Technology in Computer Science and Engineering. I like exploring how software works, strengthening my problem-solving skills, and learning technologies by building projects.</p><p>My current interests include Java, data structures and algorithms, web development, and AI-related fields such as deep learning and computer vision.</p>
+          <div class="detail-chips"><span>Continuous learner</span><span>Problem solving</span><span>Product thinking</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading reveal"><p class="eyebrow">02 / EDUCATION</p><h2>The learning <span>journey.</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">UNDERGRADUATE</div><div class="timeline-content"><h3>Bachelor of Technology — Computer Science & Engineering</h3><p class="muted">Galgotias University</p><p>Building foundations in computer science, programming, algorithms, and software development.</p></div></article>
+        <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">CLASS XII</div><div class="timeline-content"><h3>Senior Secondary Education</h3><p class="muted">87.4%</p><p>Completed higher secondary education with a focus on strengthening analytical and academic fundamentals.</p></div></article>
+        <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">CLASS X</div><div class="timeline-content"><h3>Secondary Education</h3><p class="muted">JB Academy · 94%</p><p>Built a strong academic foundation and developed an interest in technology.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">03 / TECHNICAL SKILLS</p><h2>Tools I use to <span>make things.</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>Programming</h3><div class="skill-tags"><span>Java</span><span>Python</span><span>JavaScript</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">▤</div><h3>Web Technologies</h3><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">◈</div><h3>Databases & Tools</h3><div class="skill-tags"><span>MySQL</span><span>MongoDB</span><span>Git</span><span>GitHub</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">⌬</div><h3>Core Concepts</h3><div class="skill-tags"><span>DSA</span><span>OOP</span><span>DBMS</span><span>Computer Vision</span></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">04 / SELECTED PROJECTS</p><h2>Things I've <span>worked on.</span></h2></div>
+      <div class="projects-grid">
+        <article class="project-card reveal"><div class="project-top"><span class="project-number">01</span><span class="project-type">FITNESS · APP</span></div><div class="project-art art-one"><span>STRIDE<span class="art-dot">.</span></span><small>MOVE WITH PURPOSE</small></div><h3>Stride — Fitness Tracker</h3><p>A fitness-tracking app concept focused on steps, activity, calories, GPS routes, and personal progress.</p><div class="project-tags"><span>React</span><span>Capacitor</span><span>IndexedDB</span></div><a class="text-link" href="https://github.com/TejasShukla274" target="_blank" rel="noreferrer">View GitHub profile ↗</a></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-number">02</span><span class="project-type">LOGISTICS · WEB</span></div><div class="project-art art-two"><span>SHIPPING<br>WARS</span><small>SMARTER FREIGHT BIDDING</small></div><h3>Shipping Wars</h3><p>A reverse-auction logistics platform concept connecting cargo owners with transporters through competitive bidding.</p><div class="project-tags"><span>HTML/CSS/JS</span><span>Node.js</span><span>MongoDB</span></div><a class="text-link" href="https://github.com/TejasShukla274/Shipping-Wars" target="_blank" rel="noreferrer">View project ↗</a></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-number">03</span><span class="project-type">DESKTOP · AI</span></div><div class="project-art art-three"><span>J.A.R.V.I.S</span><small>YOUR DESKTOP ASSISTANT</small></div><h3>JARVIS — Desktop Assistant</h3><p>A Python desktop assistant exploring voice interaction, reminders, alarms, and productivity workflows.</p><div class="project-tags"><span>Python</span><span>PyQt5</span><span>Speech</span></div><a class="text-link" href="https://github.com/TejasShukla274/JARVIS" target="_blank" rel="noreferrer">View project ↗</a></article>
+      </div>
+      <p class="project-note">Project descriptions are summaries. Add live demo links and update technologies as each project evolves.</p>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">05 / CONTACT</p><h2>Have an idea? <span>Let's connect.</span></h2></div>
+        <div class="contact-grid">
+          <div class="contact-copy reveal"><p>I'm always open to learning opportunities, meaningful collaborations, and conversations about technology.</p><a class="email-link" href="mailto:tejasshukla274@gmail.com">tejasshukla274@gmail.com ↗</a></div>
+          <form class="contact-form reveal" id="contactForm">
+            <label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required>
+            <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+            <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Tell me what's on your mind..." required></textarea>
+            <button class="btn primary" type="submit">Prepare email <span>↗</span></button><p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="social-links"><a href="https://github.com/TejasShukla274" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/tejas-shukla-8a1168243" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="mailto:tejasshukla274@gmail.com">Email ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer container"><a class="logo" href="#home">TS<span>.</span></a><p>Designed & built with curiosity. © <span id="year"></span> Tejas Shukla.</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
